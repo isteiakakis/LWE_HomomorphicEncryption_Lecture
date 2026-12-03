@@ -1,6 +1,6 @@
 # Lecture Notes on LWE and Homomorphic Encryption
 
-The last chapter lecture material from the course Number Theory and Cryptography 2025-2026.
+The last chapter lecture material that I developed as a graduate teaching assistant for the course Number Theory and Cryptography 2025-2026.
 
 It includes:
 * Introduction to lattices
